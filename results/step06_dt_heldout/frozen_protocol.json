@@ -1,0 +1,76 @@
+{
+  "protocol_version": "step06-dt-heldout-renamed-v1",
+  "frozen_before_test": true,
+  "freeze_scope": "This rerun only; earlier DT test exposure is not undone",
+  "historical_test_exposure": true,
+  "frozen_utc": "2026-12-05T15:37:19.919471+00:00",
+  "research_question": "How much explicit linguistic information is sufficient for decision-tree NER, and how does IG compare to frequency selection?",
+  "dataset": "CoNLL-2003 English; original official train and test split; do not refit on dev",
+  "train_sha256": "fc41b646fd7d5dd5618a7ded3af89b3a6f6a86e72582c2f5a8a55209954c994c",
+  "dev_sha256": "01867a2b33ea7604589ea534ea075a196ce04e7cee9b384e05debbbaf55ff46d",
+  "stage4_config_sha256": "a49d3002339308945a15e06f89b36005931a15d37f831bf925854b379b4d85ba",
+  "stage4_results_sha256": "17cf64f84bd887b34047f551616cb0f62b097137e7af8913f3c4c6bdf13c01c2",
+  "source_sha256": {
+    "step02_dt_baseline.py": "ec0fad958d452910413d28237dd0467b269e7afa9bf008de17b6d3d6927c8471",
+    "step03_feature_selection.py": "114b048644ce850bddfcbd19c66fa24052c6277bee299ab758ae735ca595e9bb",
+    "step04_ablation_controls.py": "00b311d656e198431b178c572317aaf4685c6b3f50b4fe121c5262fa689f59fd",
+    "step05_robustness.py": "c2bbf81e2aaae20207fcf2704ad1bdc9ddfdc5e510b4bb40e827a643e605123d",
+    "step06_dt_heldout.py": "26c1141e17d63d3ce564b894ce27898c3e439dd6f21b98a65c04ad73e3dc3c10"
+  },
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "feature_space": "v3 C4 DictVectorizer, binary one-hot indicators; train-only ranking",
+  "total_features": 11179,
+  "features_by_model_sha256": {
+    "IG_k250_d12": "a9d9c8b70222f07122d1f9c7f26a6c1aa4a41948bde1e6a437ff1bc53fa5da3f",
+    "IG_k500_d12": "b226121c940f20045929a17fd23cb179ffe0e6abe4c6e5ba02903d094652e596",
+    "IG_k1000_d12": "06359d4a8646c80e5048138f02282e2c47a1b5a515efa0cd2c2c51714959e3f8",
+    "FREQUENCY_k250_d12": "92a0f4cf21242ac1c04cdc1e74437612bf20539c05810421643d426c0a4b12bf",
+    "FREQUENCY_k500_d12": "16a58ab2db0e98469111a8872d2b6e98be7533a09a723c29804fed65d4593f3a",
+    "FREQUENCY_k1000_d12": "9bf4e88e445c33ed8c47c9a714b5654f21f83294960562e329af6e2eb231d669",
+    "FULL_k11179_d12": "9f372b0ff052662455a28ff92f46862601333f504e81a18233e82e24bd9aed82"
+  },
+  "model_ids": [
+    "IG_k250_d12",
+    "IG_k500_d12",
+    "IG_k1000_d12",
+    "FREQUENCY_k250_d12",
+    "FREQUENCY_k500_d12",
+    "FREQUENCY_k1000_d12",
+    "FULL_k11179_d12"
+  ],
+  "depth": 12,
+  "min_samples_leaf": 10,
+  "class_weight": null,
+  "criterion": "entropy",
+  "seed": 42,
+  "decoder": "Sentence-local illegal I-X -> B-X without gold, v3",
+  "metric": "seqeval strict IOB2 exact-span P/R/F1",
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 50000042,
+  "bootstrap_unit": "sentence",
+  "comparisons": [
+    [
+      "IG_k250_d12",
+      "FREQUENCY_k250_d12"
+    ],
+    [
+      "IG_k500_d12",
+      "FREQUENCY_k500_d12"
+    ],
+    [
+      "IG_k1000_d12",
+      "FREQUENCY_k1000_d12"
+    ],
+    [
+      "IG_k500_d12",
+      "FULL_k11179_d12"
+    ],
+    [
+      "FREQUENCY_k250_d12",
+      "FULL_k11179_d12"
+    ]
+  ],
+  "pos_setting": "dataset-supplied POS, including neighboring token POS",
+  "test_data_accessed": false
+}

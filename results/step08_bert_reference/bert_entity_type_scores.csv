@@ -1,0 +1,5 @@
+model,entity_type,precision,recall,f1,support
+BERT_dslim_bert-base-NER,PER,0.957328,0.957328,0.957328,1617
+BERT_dslim_bert-base-NER,LOC,0.932051,0.929257,0.930651,1668
+BERT_dslim_bert-base-NER,ORG,0.887911,0.910897,0.899257,1661
+BERT_dslim_bert-base-NER,MISC,0.781965,0.827635,0.804152,702

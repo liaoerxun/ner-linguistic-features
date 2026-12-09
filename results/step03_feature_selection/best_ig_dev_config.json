@@ -1,0 +1,21 @@
+{
+  "method": "IG",
+  "repeat": "",
+  "selected_features": 1000,
+  "full_features": 11179,
+  "fraction_features": 0.089453,
+  "depth_requested": 12,
+  "depth_actual": 12,
+  "leaves": 507,
+  "avg_path_length": 11.7698,
+  "train_nonzero_row_fraction": 1.0,
+  "dev_nonzero_row_fraction": 1.0,
+  "selected_group_counts": "{\"CONTEXT\": 63, \"MORPH\": 834, \"ORTHO\": 70, \"POS\": 33}",
+  "split_group_counts": "{\"CONTEXT\": 172, \"MORPH\": 157, \"ORTHO\": 132, \"POS\": 45}",
+  "precision": 0.49169,
+  "recall": 0.572535,
+  "f1": 0.529041,
+  "invalid_I": 1083,
+  "total_pred_I": 2484,
+  "invalid_I_rate": 0.43599
+}

@@ -1,0 +1,8 @@
+model_a,model_b,delta_f1_a_minus_b,bootstrap_ci95_low,bootstrap_ci95_high,bootstrap_fraction_delta_leq_zero,bootstrap_replicates,resampling_unit,dataset
+IG_k250_d12,FREQUENCY_k250_d12,-0.024,-0.032623,-0.015664,1.0,1000,sentence,"development; exploratory, dev used for feature/model selection"
+IG_k500_d12,FREQUENCY_k500_d12,0.016548,0.010142,0.022965,0.0,1000,sentence,"development; exploratory, dev used for feature/model selection"
+IG_k1000_d12,FREQUENCY_k1000_d12,0.001173,-0.000794,0.003026,0.116,1000,sentence,"development; exploratory, dev used for feature/model selection"
+IG_k250_d12,FULL_k11179_d12,-0.033679,-0.041547,-0.026494,1.0,1000,sentence,"development; exploratory, dev used for feature/model selection"
+IG_k500_d12,FULL_k11179_d12,0.00036,-0.003731,0.004489,0.439,1000,sentence,"development; exploratory, dev used for feature/model selection"
+IG_k1000_d12,FULL_k11179_d12,0.001541,-0.000136,0.003135,0.04,1000,sentence,"development; exploratory, dev used for feature/model selection"
+FREQUENCY_k250_d12,FULL_k11179_d12,-0.009679,-0.014898,-0.004536,1.0,1000,sentence,"development; exploratory, dev used for feature/model selection"

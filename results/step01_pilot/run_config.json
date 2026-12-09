@@ -1,0 +1,23 @@
+{
+  "train": "data/eng.train",
+  "dev": "data/eng.testa",
+  "train_sentences": 2000,
+  "dev_sentences": 400,
+  "n_train_arg": 2000,
+  "n_dev_arg": 400,
+  "seed": 42,
+  "depths": [
+    4,
+    8,
+    12
+  ],
+  "class_weights": [
+    "none",
+    "balanced"
+  ],
+  "min_samples_leaf": 10,
+  "criterion": "entropy",
+  "metric": "IOB2-normalized exact-span micro F1; main=repair illegal I to B; strict also reported",
+  "strict_metric": "Raw illegal I starts dropped",
+  "label_repair": "Illegal predicted I-X -> B-X when no preceding B-X/I-X"
+}

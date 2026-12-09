@@ -1,0 +1,6 @@
+model_a,model_b,delta_f1_a_minus_b,bootstrap_ci95_low,bootstrap_ci95_high,bootstrap_repeats,resampling_unit,note
+LR_IG_k250,LR_FREQUENCY_k250,0.002303,-0.008352,0.013887,1000,sentence,"Exploratory dev; fixed predictions, unadjusted percentile CI"
+LR_IG_k500,LR_FREQUENCY_k500,0.013119,0.003348,0.022848,1000,sentence,"Exploratory dev; fixed predictions, unadjusted percentile CI"
+LR_IG_k1000,LR_FREQUENCY_k1000,0.019834,0.010008,0.028535,1000,sentence,"Exploratory dev; fixed predictions, unadjusted percentile CI"
+LR_IG_k500,LR_FULL_k11179,-0.124478,-0.135739,-0.113058,1000,sentence,"Exploratory dev; fixed predictions, unadjusted percentile CI"
+LR_FREQUENCY_k250,LR_FULL_k11179,-0.198495,-0.212064,-0.185484,1000,sentence,"Exploratory dev; fixed predictions, unadjusted percentile CI"

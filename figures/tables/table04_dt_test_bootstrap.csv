@@ -1,0 +1,6 @@
+model_a,model_b,delta_f1_a_minus_b,bootstrap_ci95_low,bootstrap_ci95_high,bootstrap_repeats,resampling_unit,note
+IG_k250_d12,FREQUENCY_k250_d12,-0.006777,-0.014317,0.001153,1000,sentence,"predeclared exploratory comparisons; percentile CI, no multiplicity adjustment"
+IG_k500_d12,FREQUENCY_k500_d12,0.002044,-0.004781,0.008882,1000,sentence,"predeclared exploratory comparisons; percentile CI, no multiplicity adjustment"
+IG_k1000_d12,FREQUENCY_k1000_d12,0.001226,-0.000757,0.003299,1000,sentence,"predeclared exploratory comparisons; percentile CI, no multiplicity adjustment"
+IG_k500_d12,FULL_k11179_d12,-0.002711,-0.006597,0.001261,1000,sentence,"predeclared exploratory comparisons; percentile CI, no multiplicity adjustment"
+FREQUENCY_k250_d12,FULL_k11179_d12,-0.009242,-0.013996,-0.004573,1000,sentence,"predeclared exploratory comparisons; percentile CI, no multiplicity adjustment"

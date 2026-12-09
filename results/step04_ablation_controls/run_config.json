@@ -1,0 +1,53 @@
+{
+  "timestamp_utc": "2026-12-05T15:35:46.745213+00:00",
+  "stage": "Step 04 group ablation and selection controls",
+  "train": "data/eng.train",
+  "dev": "data/eng.testa",
+  "train_sentences": 14041,
+  "dev_sentences": 3250,
+  "train_tokens": 203621,
+  "dev_tokens": 51362,
+  "features": "Exact v3 C4 features; no additional features",
+  "encoded_features": 11179,
+  "full_feature_group_counts": {
+    "CONTEXT": 94,
+    "MORPH": 10382,
+    "ORTHO": 658,
+    "POS": 45
+  },
+  "experiment_mode": "both",
+  "top_k": [
+    100,
+    250,
+    500,
+    1000
+  ],
+  "depths": [
+    8,
+    12
+  ],
+  "random_repeats": 3,
+  "seed": 42,
+  "seed_rule": "random: base_seed + 100000 + 1009*k + 31*rep; group+freq: same + 10000000",
+  "criterion": "entropy",
+  "class_weight": "none",
+  "min_samples_leaf": 10,
+  "metric": "seqeval strict IOB2 after sentence-local v3 deterministic BIO repair",
+  "pos_setting": "Dataset-supplied POS (includes adjacent POS in CONTEXT)",
+  "control_definition": {
+    "ig_formula": "Empirical I(Y; 1[one-hot feature active]) bits on TRAIN tokens only",
+    "frequency": "Training token count with encoded indicator active",
+    "group_random": "Matches IG top-k counts per feature group; uniform without replacement within group",
+    "group_freq_random": "Matches IG top-k counts per (feature group, floor(log2(1+train frequency))) stratum; uniform without replacement in each cell",
+    "frequency_selection": "Top-k one-hot indicators by descending training activation frequency",
+    "tie_break": "DictVectorizer lexicographic feature-column index"
+  },
+  "dataset_sha256": {
+    "train": "fc41b646fd7d5dd5618a7ded3af89b3a6f6a86e72582c2f5a8a55209954c994c",
+    "dev": "01867a2b33ea7604589ea534ea075a196ce04e7cee9b384e05debbbaf55ff46d"
+  },
+  "scikit_learn_version": "1.9.1",
+  "numpy_version": "2.5.5",
+  "scipy_version": "1.18.1",
+  "test_data_accessed": false
+}

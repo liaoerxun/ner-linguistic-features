@@ -1,0 +1,14 @@
+section,figure,interpretation_note
+main,fig01_feature_contribution,Dev; cumulative and drop-one-group comparisons at frozen DT depth and LR C.
+main,fig02_selection_robustness,"Dev; 20 group + frequency-matched random subsets. Boxplots are subset distributions, not confidence intervals."
+main,fig03_test_compression,Official test; matching encoded feature subsets across DT and LR.
+main,fig04_test_selection_contrasts,"Official test; 1,000 sentence-paired bootstrap replicates, unadjusted 95% percentile intervals. LR extension is retrospective."
+supplement,figS01_pilot_tuning,Pilot subset only; not directly comparable to full-corpus dev.
+supplement,figS02_dt_tuning,Full-corpus development depth and class weighting.
+supplement,figS03_initial_selection_sweep,Dev; random bands show min–max across three subsets.
+supplement,figS04_matched_controls,Dev; three random subsets per condition; separate from 20-repeat robustness.
+supplement,figS05_feature_composition,"Train-only; composition of selected columns, not feature importance or activation share."
+supplement,figS06_lr_regularization,Dev; frozen inverse regularization strength.
+supplement,figS07_entity_reference,Official test; external CoNLL-fine-tuned BERT is not a resource-matched baseline.
+supplement,figS08_diagnostics,Invalid I-tag rate before repair; development-to-test difference is descriptive.
+supplement,figS09_compression_contrasts,"Official test; unadjusted paired bootstrap intervals, not equivalence tests."

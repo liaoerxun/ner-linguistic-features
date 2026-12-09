@@ -1,0 +1,2 @@
+model,method,selected_features,precision,recall,f1,invalid_I,total_pred_I,invalid_I_rate
+BERT_dslim_bert-base-NER,BERT_REFERENCE,,0.906583,0.919263,0.912879,39,2545,0.015324

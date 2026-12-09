@@ -1,0 +1,4 @@
+k,ig_f1,frequency_f1,matched_repeats,random_mean_f1,random_sd_f1,random_min_f1,random_max_f1,random_percentile_2_5,random_percentile_97_5,ig_minus_random_mean,ig_minus_frequency,random_fraction_at_least_ig,overlap_fraction_mean,overlap_fraction_min,overlap_fraction_max,unique_random_feature_subsets,identical_to_ig_subsets
+250,0.493821,0.517821,20,0.51647,0.010973,0.498911,0.536096,0.498992,0.535964,-0.022649,-0.024,1.0,0.5172,0.488,0.548,20,0
+500,0.52786,0.511312,20,0.518164,0.009028,0.505178,0.530491,0.505264,0.530199,0.009696,0.016548,0.2,0.4612,0.44,0.486,20,0
+1000,0.529041,0.527868,20,0.52362,0.008582,0.50987,0.536866,0.510689,0.536837,0.005421,0.001173,0.35,0.4862,0.47,0.504,20,0

@@ -1,0 +1,40 @@
+{
+  "stage": "Step 05: IG/frequency robustness & error analysis",
+  "timestamp_utc": "2026-12-05T15:36:37.968864+00:00",
+  "train": "data/eng.train",
+  "dev": "data/eng.testa",
+  "train_sentences": 14041,
+  "dev_sentences": 3250,
+  "train_tokens": 203621,
+  "dev_tokens": 51362,
+  "n_train_arg": 0,
+  "n_dev_arg": 0,
+  "encoded_features": 11179,
+  "k_budgets": [
+    250,
+    500,
+    1000
+  ],
+  "depth": 12,
+  "min_samples_leaf": 10,
+  "class_weight": "none",
+  "criterion": "entropy",
+  "seed": 42,
+  "random_seed_rule": "seed + 100000 + 1009*k + 31*rep + 10000000 (v5 matched)",
+  "matched_repeats": 20,
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 40000042,
+  "bootstrap_unit": "sentence (paired dev resampling)",
+  "confidence_interval": "percentile 2.5-97.5% for paired delta F1; exploratory post-selection",
+  "feature_selection": "train-only univariate binary-indicator IG / train frequency / v5 group+log-frequency matched random",
+  "strata": "feature group and floor(log2(1+train activation count))",
+  "evaluation": "v3 IOB1 to IOB2, gold-independent repair, seqeval strict IOB2 exact span",
+  "pos_setting": "dataset-supplied POS, including neighboring POS in CONTEXT",
+  "dataset_sha256": {
+    "train": "fc41b646fd7d5dd5618a7ded3af89b3a6f6a86e72582c2f5a8a55209954c994c",
+    "dev": "01867a2b33ea7604589ea534ea075a196ce04e7cee9b384e05debbbaf55ff46d"
+  },
+  "sklearn_version": "1.9.1",
+  "no_test_data_accessed": true,
+  "important_caution": "Dev set used for model/feature budget selection in stages 1-3. Bootstrap CI is descriptive, not final confirmatory inference."
+}

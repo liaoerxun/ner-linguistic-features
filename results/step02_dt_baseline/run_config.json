@@ -1,0 +1,29 @@
+{
+  "timestamp_utc": "2026-12-05T15:34:35.100549+00:00",
+  "train": "data/eng.train",
+  "dev": "data/eng.testa",
+  "train_sentences": 14041,
+  "dev_sentences": 3250,
+  "train_tokens": 203621,
+  "dev_tokens": 51362,
+  "n_train_arg": 0,
+  "n_dev_arg": 0,
+  "seed": 42,
+  "depths": [
+    4,
+    8,
+    12
+  ],
+  "class_weights": [
+    "none",
+    "balanced"
+  ],
+  "criterion": "entropy",
+  "min_samples_leaf": 10,
+  "decoder": "Deterministic illegal I-X -> B-X, sentence-local, no gold access",
+  "metric": "seqeval: mode=strict, scheme=IOB2; exact-span micro P/R/F1",
+  "pos_setting": "Dataset-supplied POS (not predicted POS)",
+  "features": "Exactly C1-C4 as in v2; no word identity or pretrained embeddings",
+  "sklearn_version": "1.9.1",
+  "test_data_accessed": false
+}

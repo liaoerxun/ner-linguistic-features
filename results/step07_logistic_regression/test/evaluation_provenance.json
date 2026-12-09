@@ -1,0 +1,30 @@
+{
+  "version": "step07-logistic-regression-renamed-v1",
+  "evaluated_utc": "2026-12-05T15:46:50.945915+00:00",
+  "test_sha256": "6eb99dced172ba24e83db081446a9443be19993171e75c211501ce398e668074",
+  "test_sentences": 3453,
+  "test_tokens": 46435,
+  "train_sha256": "fc41b646fd7d5dd5618a7ded3af89b3a6f6a86e72582c2f5a8a55209954c994c",
+  "lr_manifest_sha256": "5801a157f6f87ed40c94dab8873ac7eb35b9da31ddb010fc849911d33604c14e",
+  "dt_manifest_sha256": "a4ee2ebb287bf4fc08c76396853e2451b71a650d5e6d677ff7cedefd0fe6b649",
+  "dt_provenance_sha256": "f5578649178fc855297920892a535497b857f42bb7b24b331cc237868771c6f5",
+  "dt_results_sha256": "7d6500e29027078b21a3365dad9ca948221c80f094539d3a7e3c8ec41c8b6bfd",
+  "dt_predictions_sha256": "73900ccdb27cd102e432989c539fc29ed10019004e7303f604402423ff16baa6",
+  "models_evaluated": [
+    "LR_FULL_k11179",
+    "LR_IG_k250",
+    "LR_IG_k500",
+    "LR_IG_k1000",
+    "LR_FREQUENCY_k250",
+    "LR_FREQUENCY_k500",
+    "LR_FREQUENCY_k1000"
+  ],
+  "C": 1.0,
+  "bootstrap_seed": 50000042,
+  "bootstrap_repeats": 1000,
+  "resampling_unit": "sentence",
+  "metric": "strict IOB2 exact-span after v3 deterministic repair",
+  "design": "retrospective cross-classifier extension; originally developed after DT test access; rerun freezes LR before its evaluation",
+  "one_time_evaluation": true,
+  "note": "Do not tune on test outcomes; descriptive comparisons; no multiplicity correction; fixed-model sentence bootstrap only."
+}

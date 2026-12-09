@@ -1,0 +1,6 @@
+model_a,model_b,delta_f1_a_minus_b,bootstrap_ci95_low,bootstrap_ci95_high,bootstrap_repeats,resampling_unit,note
+LR_IG_k250,LR_FREQUENCY_k250,0.005600,-0.006578,0.016937,1000,sentence,Retrospective LR extension; unadjusted percentile CI
+LR_IG_k500,LR_FREQUENCY_k500,0.014837,0.004060,0.025719,1000,sentence,Retrospective LR extension; unadjusted percentile CI
+LR_IG_k1000,LR_FREQUENCY_k1000,0.015920,0.006401,0.025147,1000,sentence,Retrospective LR extension; unadjusted percentile CI
+LR_IG_k500,LR_FULL_k11179,-0.103215,-0.115065,-0.091558,1000,sentence,Retrospective LR extension; unadjusted percentile CI
+LR_FREQUENCY_k250,LR_FULL_k11179,-0.160684,-0.174855,-0.147002,1000,sentence,Retrospective LR extension; unadjusted percentile CI

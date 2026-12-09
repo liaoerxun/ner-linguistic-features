@@ -1,0 +1,90 @@
+{
+  "version": "step07-logistic-regression-renamed-v1",
+  "frozen_utc": "2026-12-05T15:44:53.392584+00:00",
+  "train_sha256": "fc41b646fd7d5dd5618a7ded3af89b3a6f6a86e72582c2f5a8a55209954c994c",
+  "dev_sha256": "01867a2b33ea7604589ea534ea075a196ce04e7cee9b384e05debbbaf55ff46d",
+  "stage4_config_sha256": "a49d3002339308945a15e06f89b36005931a15d37f831bf925854b379b4d85ba",
+  "stage4_results_sha256": "17cf64f84bd887b34047f551616cb0f62b097137e7af8913f3c4c6bdf13c01c2",
+  "source_sha256": {
+    "step02_dt_baseline.py": "ec0fad958d452910413d28237dd0467b269e7afa9bf008de17b6d3d6927c8471",
+    "step03_feature_selection.py": "114b048644ce850bddfcbd19c66fa24052c6277bee299ab758ae735ca595e9bb",
+    "step04_ablation_controls.py": "00b311d656e198431b178c572317aaf4685c6b3f50b4fe121c5262fa689f59fd",
+    "step05_robustness.py": "c2bbf81e2aaae20207fcf2704ad1bdc9ddfdc5e510b4bb40e827a643e605123d",
+    "step06_dt_heldout.py": "26c1141e17d63d3ce564b894ce27898c3e439dd6f21b98a65c04ad73e3dc3c10",
+    "step07_logistic_regression.py": "8248510b670b290739c0128549a416802b304105fa2c4f869830862736967c34"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "seqeval": "1.2.2",
+    "threadpoolctl": "3.8.0"
+  },
+  "C": 1.0,
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selection": "max dev entity F1; ties smaller C",
+  "solver": "lbfgs",
+  "penalty": "L2 (default)",
+  "max_iter": 5000,
+  "tol": 0.0001,
+  "class_weight": null,
+  "seed": 42,
+  "k_budgets": [
+    250,
+    500,
+    1000
+  ],
+  "total_features": 11179,
+  "matched_repeats": 20,
+  "threads": 1,
+  "all_subsets_verified_against_stage4": true,
+  "subsets": {
+    "FULL": "9f372b0ff052662455a28ff92f46862601333f504e81a18233e82e24bd9aed82",
+    "IG_250": "a9d9c8b70222f07122d1f9c7f26a6c1aa4a41948bde1e6a437ff1bc53fa5da3f",
+    "FREQUENCY_250": "92a0f4cf21242ac1c04cdc1e74437612bf20539c05810421643d426c0a4b12bf",
+    "IG_500": "b226121c940f20045929a17fd23cb179ffe0e6abe4c6e5ba02903d094652e596",
+    "FREQUENCY_500": "16a58ab2db0e98469111a8872d2b6e98be7533a09a723c29804fed65d4593f3a",
+    "IG_1000": "06359d4a8646c80e5048138f02282e2c47a1b5a515efa0cd2c2c51714959e3f8",
+    "FREQUENCY_1000": "9bf4e88e445c33ed8c47c9a714b5654f21f83294960562e329af6e2eb231d669"
+  },
+  "dev_output_sha256": {
+    "ablation_summary.csv": "fc9764ce533466ff9ca4bdccd5a46aaf4c0bcec4578915431c37ecc4cb526bf2",
+    "cumulative_summary.csv": "cb2321fd104d3c969ffe8de8049c9a7861aa99721ef948ccd13b60a317bc0646",
+    "entity_type_scores.csv": "de6cedb5dea5c6a260f8596d921641946c339d36cb810a3550912b04faa748a1",
+    "error_examples.csv": "bb5b34d2b6ddc958f8a08edfc919d5626891ea17e245bccfcac78ec78d40e09f",
+    "model_results.csv": "eed33a112d64be43dc62ebf59f21d35cd015c76bf13330c42500cf9ac3fec89a",
+    "paired_bootstrap.csv": "1bafd1f529373ab934c382e747f2caad83a11fe26f29789d46abee107a4086c7",
+    "prediction_sequences.jsonl": "83a863065a1fda71798cb7e3c4af559629b91a7528bf975be18699780526c361",
+    "regularization_selection.csv": "227ceeb08f0190cb4b5b9a816ef7e8eaf0b72cf7630f89e130ca264d4e0ac54e",
+    "robustness_summary.csv": "d1875b2fb644b0c23c534e0322ffe008175ba98d72096bc6e2d48769ec41a0db"
+  },
+  "test_comparisons": [
+    [
+      "LR_IG_k250",
+      "LR_FREQUENCY_k250"
+    ],
+    [
+      "LR_IG_k500",
+      "LR_FREQUENCY_k500"
+    ],
+    [
+      "LR_IG_k1000",
+      "LR_FREQUENCY_k1000"
+    ],
+    [
+      "LR_IG_k500",
+      "LR_FULL_k11179"
+    ],
+    [
+      "LR_FREQUENCY_k250",
+      "LR_FULL_k11179"
+    ]
+  ],
+  "test_data_accessed_by_stage7_dev": false,
+  "design": "retrospective cross-classifier extension; originally developed after DT test access; rerun freezes LR before its evaluation"
+}

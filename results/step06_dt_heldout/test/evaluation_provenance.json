@@ -1,0 +1,32 @@
+{
+  "protocol_version": "step06-dt-heldout-renamed-v1",
+  "evaluation_started_utc": "2026-12-05T15:45:52.480157+00:00",
+  "evaluated_utc": "2026-12-05T15:45:58.672612+00:00",
+  "test_file": "data/eng.testb",
+  "test_sha256": "6eb99dced172ba24e83db081446a9443be19993171e75c211501ce398e668074",
+  "test_sentences": 3453,
+  "test_tokens": 46435,
+  "train_sha256": "fc41b646fd7d5dd5618a7ded3af89b3a6f6a86e72582c2f5a8a55209954c994c",
+  "freeze_manifest_sha256": "a4ee2ebb287bf4fc08c76396853e2451b71a650d5e6d677ff7cedefd0fe6b649",
+  "source_sha256": {
+    "step02_dt_baseline.py": "ec0fad958d452910413d28237dd0467b269e7afa9bf008de17b6d3d6927c8471",
+    "step03_feature_selection.py": "114b048644ce850bddfcbd19c66fa24052c6277bee299ab758ae735ca595e9bb",
+    "step04_ablation_controls.py": "00b311d656e198431b178c572317aaf4685c6b3f50b4fe121c5262fa689f59fd",
+    "step05_robustness.py": "c2bbf81e2aaae20207fcf2704ad1bdc9ddfdc5e510b4bb40e827a643e605123d",
+    "step06_dt_heldout.py": "26c1141e17d63d3ce564b894ce27898c3e439dd6f21b98a65c04ad73e3dc3c10"
+  },
+  "models_evaluated": [
+    "IG_k250_d12",
+    "IG_k500_d12",
+    "IG_k1000_d12",
+    "FREQUENCY_k250_d12",
+    "FREQUENCY_k500_d12",
+    "FREQUENCY_k1000_d12",
+    "FULL_k11179_d12"
+  ],
+  "test_used_for_selection": false,
+  "one_time_evaluation": true,
+  "metric": "seqeval strict IOB2 exact span after deterministic v3 repair",
+  "pos_setting": "dataset-supplied POS; not text-only NER",
+  "inference_warning": "Five predeclared comparisons; percentile CIs not multiplicity-adjusted"
+}

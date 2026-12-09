@@ -1,0 +1,16 @@
+{
+  "condition": "C4",
+  "class_weight": "none",
+  "requested_depth": 12,
+  "actual_depth": 12,
+  "leaves": 462,
+  "encoded_features": 11179,
+  "avg_path_length": 11.8272,
+  "split_counts": "{\"CONTEXT\": 151, \"MORPH\": 166, \"ORTHO\": 108, \"POS\": 36}",
+  "precision": 0.489279,
+  "recall": 0.572198,
+  "f1": 0.5275,
+  "invalid_I": 1092,
+  "total_pred_I": 2486,
+  "invalid_I_rate": 0.43926
+}

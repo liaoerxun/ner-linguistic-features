@@ -1,0 +1,53 @@
+{
+  "timestamp_utc": "2026-12-05T15:35:05.493853+00:00",
+  "stage": "IG ranking of binary C4 DictVectorizer columns, train-only",
+  "train": "data/eng.train",
+  "dev": "data/eng.testa",
+  "train_sentences": 14041,
+  "dev_sentences": 3250,
+  "train_tokens": 203621,
+  "dev_tokens": 51362,
+  "encoded_features": 11179,
+  "requested_top_k": [
+    25,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    5000
+  ],
+  "effective_top_k_including_full": [
+    25,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000,
+    5000,
+    11179
+  ],
+  "depths": [
+    8,
+    12
+  ],
+  "random_repeats": 3,
+  "seed": 42,
+  "random_seeds": [
+    1042,
+    1043,
+    1044
+  ],
+  "criterion": "entropy",
+  "class_weight": "none",
+  "min_samples_leaf": 10,
+  "metric": "seqeval strict IOB2 after sentence-local v3 deterministic BIO repair",
+  "pos_setting": "Dataset-supplied POS",
+  "feature_space": "v3 C4 orthographic, morphology, POS, contextual features",
+  "ranking_tie_break": "name order (DictVectorizer lexicographic columns)",
+  "ig_definition": "empirical I(Y; indicator(feature active)) in bits, each one-hot column independently",
+  "scikit_learn_version": "1.9.1",
+  "test_data_accessed": false
+}
