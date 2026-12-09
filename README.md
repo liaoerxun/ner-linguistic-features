@@ -172,3 +172,9 @@ The final experiments constitute a retrospective rerun.
 The test set was accessed during earlier DT experiments.
 Freezing the final configurations ensures reproducibility
 but does not establish an independently held-out evaluation.
+
+
+#### Step 10: Visualization
+```bash
+uv run --locked python scripts/step10_visualize_results.py
+```
